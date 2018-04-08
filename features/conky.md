@@ -17,9 +17,9 @@ these information have an icon assigned which are downloaded from http://www.fla
 
 Icon | Creator
 --- | ---
-<img src="battery.png" width="48"> | Icon made by [Lucy-G](http://www.flaticon.com/authors/lucy-g) from www.flaticon.com 
-<img src="sun.png" width="48"> | Icon made by [Rami McMin](http://www.flaticon.com/authors/rami-mcmin) from www.flaticon.com
-<img src="speaker.png" width="48"> | Icon made by [Gregor Cresnar](http://www.flaticon.com/authors/gregor-cresnar) from www.flaticon.com
+<img src="features/battery.png" width="48"> | Icon made by [Lucy-G](http://www.flaticon.com/authors/lucy-g) from www.flaticon.com 
+<img src="features/sun.png" width="48"> | Icon made by [Rami McMin](http://www.flaticon.com/authors/rami-mcmin) from www.flaticon.com
+<img src="features/speaker.png" width="48"> | Icon made by [Gregor Cresnar](http://www.flaticon.com/authors/gregor-cresnar) from www.flaticon.com
 
 ### The Computer Conky
 
