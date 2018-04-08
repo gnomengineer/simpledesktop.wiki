@@ -1,4 +1,4 @@
-[Back to home](../)
+[Back to home](.)
 
 ## Tab switcher
 
