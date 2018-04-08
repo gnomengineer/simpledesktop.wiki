@@ -1,13 +1,13 @@
-[Back to Home](../home.md)
+[Back to Home](../)
 
-[Alt+Tab Behaviour](alttab.md)
+[Alt+Tab Behaviour](alttab)
 
-[Conky Configuration](conky.md)
+[Conky Configuration](conky)
 
-[Start View](startview.md)
+[Start View](startview)
 
-[Application Rules](rules.md)
+[Application Rules](rules)
 
-[Shortcuts](shortcuts.md)
+[Shortcuts](shortcuts)
 
-[List of Application](applications.md)
+[List of Application](applications)
