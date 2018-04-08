@@ -9,5 +9,3 @@
 [Application Rules](rules)
 
 [Shortcuts](shortcuts)
-
-[List of Application](applications)
