@@ -1,3 +1,5 @@
+[Back to Home](../Home.md)
+
 ## Conky Features
 
 the environment uses 2 conky settings (further called *widget*).  

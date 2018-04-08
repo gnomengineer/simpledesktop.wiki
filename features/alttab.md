@@ -1,3 +1,5 @@
+[Back to home](../Home.md)
+
 ## Tab switcher
 
 With the awesome-switcher-preview is a module for the awesomeWM included.
