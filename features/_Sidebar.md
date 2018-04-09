@@ -6,6 +6,8 @@
 
 [Start View](startview)
 
+[Battery HUD](battery)
+
 [Application Rules](rules)
 
 [Shortcuts](shortcuts)
