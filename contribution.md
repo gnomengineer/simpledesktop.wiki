@@ -12,8 +12,10 @@ And make sure you don't add a security leak to the configuration
 ### Adding applications
 For adding applications the process to propose them to the repo is quite similar as for adding scripts.
 Place your applications in the [packages.both](../tree/master/livecd/packages.both) at the end.  
-The only difference here; applications have to be ligthweight.
+The only restriction here; applications have to be lightweight.
 
 An example for a **non** lightweight application: _blender or intelij_. They might be good application for normal use, they also tend to have a ton of features or are non-intuitive.
 
 And only recommend tools that you also would use. Additionally _simpledesktop_ should still be simple after all. So more than one applications for one purpose should be avoided (e.g. multiple Video Viewer).
+
+If you don't want to share your great applications or scripts you still can fork this repository.
