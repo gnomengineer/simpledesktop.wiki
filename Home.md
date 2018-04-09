@@ -1,4 +1,4 @@
-#Welcome to the SimpleDesktop wiki!
+# Welcome to the SimpleDesktop wiki!
 
 SimpleDesktop is a complete computer environment based upon ArchLinux and AwesomeWM.  
 It lays focus on *efficient* use of the entire system.
@@ -15,7 +15,7 @@ The whole project summarizes under the quote **"Less is often more"**.
 In here you find informatin about...
 
 * contribution
-* detailed installation process
-* detailed building and deployment process
+* installation variants
+* building and deployment steps
 * key features coverage
 * list of application
