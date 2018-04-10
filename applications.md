@@ -7,6 +7,8 @@
 * scrot
 * slock
 * alsa pkgs
+* pulseaudio (-alsa)
+* pavucontrol
 * awesomeWM
 * compton
 * conky-lua
@@ -22,7 +24,7 @@
 ### Multimedia Apps
 * mypaint
 * gimp
-* audacity _ardour in evaluation_
+* audacity _(ardour in evaluation)_
 * inkscape
 * moc
 * feh
@@ -30,6 +32,7 @@
 
 ### Development Apps
 * gcc
+* qt5-base
 * base-devel
 * git
 * plantuml
