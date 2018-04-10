@@ -33,6 +33,8 @@
 ### Development Apps
 * gcc
 * qt5-base
+* lua
+* python(2)
 * base-devel
 * git
 * plantuml
