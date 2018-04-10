@@ -12,7 +12,7 @@
 * conky-lua
 
 ### Office Apps
-* epiphany _or chromium_
+* chromium
 * evince
 * transmission-qt
 * (g)vim
