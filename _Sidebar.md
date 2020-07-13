@@ -4,7 +4,7 @@
 
 [Installation](installation)
 
-[Building & Deployment](building)
+[Build Process](building)
 
 [Features](alttab)
 
