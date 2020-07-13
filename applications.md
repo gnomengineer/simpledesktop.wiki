@@ -14,7 +14,7 @@
 * conky-lua
 
 ### Office Apps
-* chromium
+* firefox
 * evince
 * transmission-qt
 * (g)vim
@@ -34,7 +34,7 @@
 * gcc
 * qt5-base
 * lua
-* python(2)
+* python
 * base-devel
 * git
 * plantuml
@@ -44,4 +44,4 @@
 * QtCreator
 
 ### Communication Apps
-* irssi
+* hexchat
