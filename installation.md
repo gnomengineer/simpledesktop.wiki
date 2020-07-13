@@ -5,7 +5,7 @@ The _simpledesktop_ environment can be installed by building the ISO image from 
 ### Use pre-built ISO image
 Follow the steps below to install the *SimpleDesktop* from an ISO image file
 
-1. Download the image file from [here](.) 
+1. Download the image file from [here](.) or build your own according as described in [Build & Deploy](building)
 2. Copy the image onto an USB stick or whatever medium you want to use to install on your target system.  
    `dd bs=4M if=/path/to/your/image of=/dev/sdX`
 3. Start up the live image on the target system
@@ -21,7 +21,8 @@ Follow the steps below to install the *SimpleDesktop* from an ISO image file
     **The path to the .efi file has to be relative from the EFI System Partition!**
 7. (Optional) adjust the system to your custom needs
 8. (Optional) execute the `aftermath.sh` script to download all configurations
-9. exit sub-root system by pressing `Ctrl+D` and then unmount everything `umount -R /mnt`
+9. exit sub-root system by pressing `Ctrl+D` and then unmount everything  
+`umount -R /mnt`
 10. Power off, remove USB drive and restart
 
 You should be good to go.
