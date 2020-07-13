@@ -1,19 +1,50 @@
-## Building
+## Build Process
 The building process is fairly easy and quite fast. The output is a Live-CD ISO image (further called live-image).
 
-### Adjust the settings
-Change the iso image name in [build.sh](../tree/master/livecd/build.sh) to whatever suits the best. Also adjust the [packages.both](../tree/master/livecd/packages.both) file with the wanted packages
+### Preparation
+Out of the box this project provides a suitable collection of applications and configurations.
+So continue to [Build](Build) if you want to use the out-of-box configuration.
+In case you want to adjust some or all of them this gives you an overview on what is stored in which directory
 
-in the [skel](../tree/master/livecd/airootfs/etc/skel) folder are all user configuration located. this becomes the users home directory.  
-Adjust the configuration files in here as needed
+#### customization-parts
+in the directory [customization-parts/skel](customization-parts/skel/) is the content for your end user.
+Everything in there ends up in the `HOME` directory of the end user.
+It contains mostly static configuration files/folders.
 
-also change the `hostname` in [hostname](../tree/master/livecd/airootfs/etc/hostname) if needed
+> **Note: Configurations available over a repository are added with the `aftermath.sh` script.**
 
-Last change the user name in [sudoers:74-76](../tree/master/livecd/airootfs/etc/sudoers) and [customize_airootfs.sh:15-17](../blob/master/livecd/airootfs/root/customize_airootfs.sh) to the desired user name
+The [packages.txt](../tree/master/customization-parts/packages.txt) file contains all the applications that are being installed later.
 
-### Run the build
-execute the following command as root in the livecd environment  
-`./build.sh`
+The [customize_airootfs.sh](../tree/master/customization-parts/customize_airootfs.sh) is responsible for customizing the root system later.
+It contains important commands for your end system
+* complete `useradd` command with the users groups included
+* a variable for the `USERNAME`
+* setting locale and timezone
+* changing root shell
+* customize system settings
 
-This produces 2 folders `out/` and `work/`. In `out/` is now the newly created ISO image.
-> **Make sure that the whole livecd/ folder has root access only for the build script to work**
+Then there are hostname, locale.conf and user-rights config files which are added to the systems `/etc` directory.
+
+#### helper scripts
+Contains the `aftermath.sh` for installing/downloading configurations on the finished system.
+This gets copied to the users `HOME` directory.
+
+It also contains the `install.sh` script which is responsible for partitioning, mounting, copying files and removing live system parts to make a non-live system.
+This gets copied to the roots `HOME` directory and is not required on the end system anymore.
+
+
+#### awesomeWM configuration
+In the [src/](../tree/master/src) folder is the complete awesomeWM configuration.
+It contains submodules and features according to the [features chapter](features/)
+
+This configuration is later installed via the `aftermath.sh` script and editing locally is not affecting the later installation.
+
+> Note: changing this is not recommended unless you're familiar with AwesomeWM and its configuration
+
+### Build
+Once you completed the preparation step or are happy with the given configuration, start the build process  
+`./createAndRunCustomISO.sh [OUTPUT_FOLDER]`
+
+This creates a folder called OUTPUT_FOLDER if it does not exist and builds the ISO image according to the configurations above.
+
+The final ISO image is located in `OUTPUT_FOLDER/livecd/out/`
